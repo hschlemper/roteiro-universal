@@ -1,0 +1,12 @@
+{
+  "name": "roteiro-universal",
+  "description": "Roteiros de Reels, TikTok, Shorts, carrosséis e Stories para qualquer nicho, com 7 gatilhos da atenção e 7 blocos. Criada pela Easy Media.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Easy Media",
+    "url": "https://easymediamarketing.com.br"
+  },
+  "homepage": "https://easymediamarketing.com.br",
+  "license": "CC-BY-4.0",
+  "keywords": ["roteiro", "reels", "tiktok", "carrossel", "gancho", "marketing", "conteudo"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "easy-media",
+  "description": "Skills gratuitas da Easy Media para criar conteúdo que prende a atenção.",
+  "owner": {
+    "name": "Easy Media",
+    "url": "https://easymediamarketing.com.br"
+  },
+  "plugins": [
+    {
+      "name": "roteiro-universal",
+      "source": "./",
+      "description": "Roteiros de Reels, TikTok, Shorts, carrosséis e Stories para qualquer nicho, com 7 gatilhos da atenção e 7 blocos.",
+      "version": "1.0.0"
+    }
+  ]
+}
